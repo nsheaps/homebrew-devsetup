@@ -9,8 +9,8 @@ class ClaudeRc < Formula
 
   on_macos do
     on_arm do
-      url 'https://github.com/nsheaps/agents/archive/refs/tags/v0.3.204.tar.gz'
-      sha256 'a050f927defe8cf4da24387dfc9c2609aec9ef161d2e645c9822d1d9df16075a'
+      url 'https://github.com/nsheaps/agents/archive/refs/tags/v0.3.205.tar.gz'
+      sha256 'ee62cfea8728d9a39af21b03e2b3faff9c733a0c95d0eb4b73c0ed08809c7abe'
     end
     on_intel do
       url 'https://github.com/nsheaps/agents/releases/download/claude-rc-v0.1.0/claude-rc-0.1.0-darwin-x64.tar.gz'

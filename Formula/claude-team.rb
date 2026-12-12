@@ -4,8 +4,8 @@
 class ClaudeTeam < Formula
   desc 'Launch and manage Claude Code agent team sessions'
   homepage 'https://github.com/nsheaps/agent-team'
-  url 'https://github.com/nsheaps/agent-team/archive/refs/tags/v0.3.210.tar.gz'
-  sha256 '563c04dbb3b330417c7caed663aa0e0a5974b8efe4fc26a1bc92db717a0c44db'
+  url 'https://github.com/nsheaps/agent-team/archive/refs/tags/v0.3.211.tar.gz'
+  sha256 '20a41d5baa663ac87c7dc1418ea84967273b965992bab8ae3f791837a309af59'
   license 'MIT'
 
   head do

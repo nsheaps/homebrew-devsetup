@@ -4,8 +4,8 @@
 class AgentTeam < Formula
   desc 'Provider-agnostic agent team orchestration for Claude Code'
   homepage 'https://github.com/nsheaps/agent-team'
-  url 'https://github.com/nsheaps/agent-team/archive/refs/tags/v0.3.212.tar.gz'
-  sha256 'a0571cd9fdeb73b3f474357372fef566053ba150820c180d948623b56eb4951c'
+  url 'https://github.com/nsheaps/agent-team/archive/refs/tags/v0.3.213.tar.gz'
+  sha256 '0645c938a25b615991415b550269488d7a4e89b3d44b3e388cde1b903d0db6ad'
   license 'MIT'
 
   head do

@@ -4,8 +4,8 @@
 class GsStackStatus < Formula
   desc 'Terminal dashboard for git-spice stacked branch workflows'
   homepage 'https://github.com/nsheaps/gs-stack-status'
-  url 'https://github.com/nsheaps/gs-stack-status/archive/refs/tags/v0.3.27.tar.gz'
-  sha256 'c610dc13d41c5147aa3698d18a5c9ff14a82feb93815e4a5cb61aa316df71cf5'
+  url 'https://github.com/nsheaps/gs-stack-status/archive/refs/tags/v0.3.28.tar.gz'
+  sha256 'dddcacec8361e70d7f0c1142517b66f3930cb71029554ae07aef2b9a15066436'
   license 'MIT'
 
   head do

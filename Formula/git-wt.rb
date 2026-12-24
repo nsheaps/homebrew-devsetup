@@ -4,8 +4,8 @@
 class GitWt < Formula
   desc 'Interactive TUI for git worktree management'
   homepage 'https://github.com/nsheaps/git-wt'
-  url 'https://github.com/nsheaps/git-wt/archive/refs/tags/v0.6.84.tar.gz'
-  sha256 '4cb2640c01fd3bb7c8da1e6a3ffcf0788437af831fdcef7045aad66fea590863'
+  url 'https://github.com/nsheaps/git-wt/archive/refs/tags/v0.6.85.tar.gz'
+  sha256 'a176d3efecd5b1b7a8a295b696b652ba7d0cd5835ea650bedcb3ae40662b1b14'
   license 'MIT'
 
   head do

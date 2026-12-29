@@ -4,8 +4,8 @@
 class Dotfiles < Formula
   desc 'Personal dotfiles: shell config plus the `dotfiles` wiring CLI'
   homepage 'https://github.com/nsheaps/dotfiles'
-  url 'https://github.com/nsheaps/dotfiles/archive/refs/tags/v0.0.39.tar.gz'
-  sha256 '945ac208b174167f1757e7b03df0dd29c090a480e0923020b45b346ab6a2f97c'
+  url 'https://github.com/nsheaps/dotfiles/archive/refs/tags/v0.0.40.tar.gz'
+  sha256 '4a00f00e0cb5770de707dffe5728194748ea0297d5540246d51fa225780e1dda'
   license 'MIT'
 
   head do

@@ -3,29 +3,34 @@
 
 class ClaudeRc < Formula
   desc 'Keep Claude Code remote-control sessions running for your repos'
-  homepage 'https://github.com/nsheaps/agents'
-  version '0.1.0'
-  license 'MIT'
+  homepage 'https://github.com/nsheaps/homebrew-devsetup'
+  version '0.2.0'
+  license :cannot_represent
+
+  # Keep the download addresses built from this constant. Renovate reads only
+  # literal address strings, and would replace a release download in this
+  # repository with a source archive of the tap.
+  RELEASE = 'https://github.com/nsheaps/homebrew-devsetup/releases/download/claude-rc-v0.2.0'
 
   on_macos do
     on_arm do
-      url 'https://github.com/nsheaps/agents/archive/refs/tags/v0.3.217.tar.gz'
-      sha256 '61d6879670041dc848fecb9c12beae0db7da05dc56c668650aff239c3d47c769'
+      url "#{RELEASE}/claude-rc-0.2.0-darwin-arm64.tar.gz"
+      sha256 '74a30852f9361bad12e0e78545511fedd3af05263d02fed4bfb4472e49d3e0b6'
     end
     on_intel do
-      url 'https://github.com/nsheaps/agents/releases/download/claude-rc-v0.1.0/claude-rc-0.1.0-darwin-x64.tar.gz'
-      sha256 '3f916e334be9d98dfa620e4c74dc18e34e6b69010acf32dde3db16d216cb806a'
+      url "#{RELEASE}/claude-rc-0.2.0-darwin-x64.tar.gz"
+      sha256 '1b5d23045acf5a4a0860f5953a99aca2bba212102903744856c36eeba0e245a8'
     end
   end
 
   on_linux do
     on_arm do
-      url 'https://github.com/nsheaps/agents/releases/download/claude-rc-v0.1.0/claude-rc-0.1.0-linux-arm64.tar.gz'
-      sha256 '5d7f44940763b41c14dd13d56263b4f464f47a00b7d59d7bdcd2078fb536eaa2'
+      url "#{RELEASE}/claude-rc-0.2.0-linux-arm64.tar.gz"
+      sha256 'bde5482d2fb0d2083fcfc7fe3f2cad77e60eaf76ce6b59e7c707a84f40997294'
     end
     on_intel do
-      url 'https://github.com/nsheaps/agents/releases/download/claude-rc-v0.1.0/claude-rc-0.1.0-linux-x64.tar.gz'
-      sha256 '0c686fb2b037f53e3b88a46f01dfe7b23eeb06d44d9f86dcf581065d60ce6b1c'
+      url "#{RELEASE}/claude-rc-0.2.0-linux-x64.tar.gz"
+      sha256 '447706d13418a843ed0ae198befaffac23839cc5244cfd8aa0ba8a70077e3de7'
     end
   end
 
@@ -35,6 +40,8 @@ class ClaudeRc < Formula
   def install
     bin.install 'claude-rc'
     bin.install 'claude-rc-daemon'
+    # Homebrew keeps LICENSE.md by itself, but not this file.
+    prefix.install 'THIRD_PARTY_NOTICES'
   end
 
   # `brew services start claude-rc` runs the daemon at login/boot. The daemon

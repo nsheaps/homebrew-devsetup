@@ -4,8 +4,8 @@
 class OpExec < Formula
   desc 'Execute commands with 1Password secrets as environment variables'
   homepage 'https://github.com/nsheaps/op-exec'
-  url 'https://github.com/nsheaps/op-exec/archive/refs/tags/v0.1.64.tar.gz'
-  sha256 'ec19c614da25c6183d4ab7b001f778229210c6a36d117ee9daf974ce742ff0db'
+  url 'https://github.com/nsheaps/op-exec/archive/refs/tags/v0.1.65.tar.gz'
+  sha256 '7347164d0fa1129e7185287dae8e551ea9f8afcbdedef3a7421034bed96f21b1'
   license 'MIT'
 
   head do

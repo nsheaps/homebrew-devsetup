@@ -11,21 +11,21 @@ class ClaudeUtils < Formula
   # else in bin/ is platform-independent bash. No node/bun is needed at runtime.
   on_macos do
     if Hardware::CPU.arm?
-      url 'https://github.com/nsheaps/claude-utils/releases/download/v0.12.419/claude-utils-darwin-arm64.tar.gz'
-      sha256 '1bee0976ed6ea8027adffd061d6edd96a0bae69a84f8488e3d106540bf8f5c85'
+      url 'https://github.com/nsheaps/claude-utils/releases/download/v0.12.420/claude-utils-darwin-arm64.tar.gz'
+      sha256 '5cec595a5899137608f73dfaa8edf86d4054a30a786bd66615d4bbb0c80a0ee4'
     else
-      url 'https://github.com/nsheaps/claude-utils/releases/download/v0.12.419/claude-utils-darwin-amd64.tar.gz'
-      sha256 '8cbe8b59a578dc5fdda621b71766ab3e71d7a65494592098159d4e9fe1a9683e'
+      url 'https://github.com/nsheaps/claude-utils/releases/download/v0.12.420/claude-utils-darwin-amd64.tar.gz'
+      sha256 '353a10f46047f56b55ebe50643bd156177042fbf175fdb67afbfd5da5e5a192e'
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url 'https://github.com/nsheaps/claude-utils/releases/download/v0.12.419/claude-utils-linux-arm64.tar.gz'
-      sha256 'eb8f7582c3452a45e005a87a8046b65ef0d76596803a30829622156451679e08'
+      url 'https://github.com/nsheaps/claude-utils/releases/download/v0.12.420/claude-utils-linux-arm64.tar.gz'
+      sha256 'fc3f3bd2e831a2aae174bb98e94dc1a2c7f8ca9e46e9566d0145dc9d8952222e'
     else
-      url 'https://github.com/nsheaps/claude-utils/releases/download/v0.12.419/claude-utils-linux-amd64.tar.gz'
-      sha256 'e334c19142426d319ad017d4c3a641a101ee99b8b025cf469883e0aa048a58eb'
+      url 'https://github.com/nsheaps/claude-utils/releases/download/v0.12.420/claude-utils-linux-amd64.tar.gz'
+      sha256 '7a87450b764b577b78a565412aba32c5f36c088bd2d6e6f426abfaa116989bb2'
     end
   end
 

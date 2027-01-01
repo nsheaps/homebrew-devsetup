@@ -4,33 +4,33 @@
 class ClaudeRc < Formula
   desc 'Keep Claude Code remote-control sessions running for your repos'
   homepage 'https://github.com/nsheaps/homebrew-devsetup'
-  version '0.2.0'
+  version '0.2.1'
   license :cannot_represent
 
   # Keep the download addresses built from this constant. Renovate reads only
   # literal address strings, and would replace a release download in this
   # repository with a source archive of the tap.
-  RELEASE = 'https://github.com/nsheaps/homebrew-devsetup/releases/download/claude-rc-v0.2.0'
+  RELEASE = 'https://github.com/nsheaps/homebrew-devsetup/releases/download/claude-rc-v0.2.1'
 
   on_macos do
     on_arm do
-      url "#{RELEASE}/claude-rc-0.2.0-darwin-arm64.tar.gz"
-      sha256 '74a30852f9361bad12e0e78545511fedd3af05263d02fed4bfb4472e49d3e0b6'
+      url "#{RELEASE}/claude-rc-0.2.1-darwin-arm64.tar.gz"
+      sha256 '7c382daba0850d6ee5bb3811e6cd60f9486291b77fed7f20946f6c149ad03e12'
     end
     on_intel do
-      url "#{RELEASE}/claude-rc-0.2.0-darwin-x64.tar.gz"
-      sha256 '1b5d23045acf5a4a0860f5953a99aca2bba212102903744856c36eeba0e245a8'
+      url "#{RELEASE}/claude-rc-0.2.1-darwin-x64.tar.gz"
+      sha256 '7dea024cf0daf66e037bcf68fc66c6be06de9ce84be7b188ee9c148f960bd2fb'
     end
   end
 
   on_linux do
     on_arm do
-      url "#{RELEASE}/claude-rc-0.2.0-linux-arm64.tar.gz"
-      sha256 'bde5482d2fb0d2083fcfc7fe3f2cad77e60eaf76ce6b59e7c707a84f40997294'
+      url "#{RELEASE}/claude-rc-0.2.1-linux-arm64.tar.gz"
+      sha256 '6ff05ed813b8dfb76028440173e1720c249c654e867c0ecb32e930187120ca1f'
     end
     on_intel do
-      url "#{RELEASE}/claude-rc-0.2.0-linux-x64.tar.gz"
-      sha256 '447706d13418a843ed0ae198befaffac23839cc5244cfd8aa0ba8a70077e3de7'
+      url "#{RELEASE}/claude-rc-0.2.1-linux-x64.tar.gz"
+      sha256 '0257b56d9aee7b2af8e8002df3c99621878c054976b21343f239a78a2a3a56c4'
     end
   end
 
